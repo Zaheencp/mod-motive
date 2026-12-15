@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-app: #09090b;
+  --bg-surface: #121215;
+  --bg-elevated: #1a1a1f;
+  --border-hairline: #242429;
+  --accent-primary: #dc2626;
+  --accent-hover: #b91c1c;
+  --text-primary: #f4f4f5;
+  --text-muted: #9ca3af;
+  --status-profit: #16a34a;
+  --status-danger: #dc2626;
+}
+
+html,
+body {
+  background-color: #09090b;
+  color: #f4f4f5;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Remove number input spinners for clean POS numeric fields */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Safe area padding helpers for iOS PWA standalone mode */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}

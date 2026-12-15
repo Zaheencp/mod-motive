@@ -1,0 +1,13 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/api/auth/route": "app/api/auth/route.js",
+  "/api/expenses/[id]/route": "app/api/expenses/[id]/route.js",
+  "/api/expenses/route": "app/api/expenses/route.js",
+  "/api/export/route": "app/api/export/route.js",
+  "/api/invoices/route": "app/api/invoices/route.js",
+  "/api/pnl/route": "app/api/pnl/route.js",
+  "/api/products/[id]/route": "app/api/products/[id]/route.js",
+  "/api/products/route": "app/api/products/route.js",
+  "/page": "app/page.js"
+}
